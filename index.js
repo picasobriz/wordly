@@ -8,7 +8,7 @@ const resultsContainer = document.getElementById("resultscontainer");
 
 //event listner for user click
 searchForm.addEventListener("submit", (event) => {
-    
+
     //preventing default state of html
     event.preventDefault();
 
@@ -16,18 +16,26 @@ searchForm.addEventListener("submit", (event) => {
     //.trim shaves off accidental spacing
     const word = SearchInput.value.trim(); 
     //if the user has submitted a word we 
-    //console.log it 
+    //console.log it for debbuging  
     if (word){
         console.log(`user searched for : ${word}`);
+        // function fetch word to call the aoi
         fetchWord(word);
+
+        //else if the user submitted nothing or spaces 
+        // console.log th check worked 
     } else {
         console.log('empty search submitted');
     }
 });
 
+
+
 //fetching data from the api
+// arrow function that fetches thr meaning of the word from the api
 const fetchWord = (word) => {
     
+//resu
     resultsContainer.innerHTML = '<p class="hereyougo">searching...</p>';
 
     const url = `https://api.dictionaryapi.dev/api/v2/entries/en/${word}`;
