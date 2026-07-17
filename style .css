@@ -1,0 +1,97 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: aquamarine; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+
+.container {
+    background-color: beige; 
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10px; 
+}
+
+
+.formheader {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.formheader h1 {
+    font-size: 2.2rem;
+    color: #032d1f; 
+    text-transform: lowercase;
+    margin-bottom: 8px;
+}
+
+.formheader p {
+    font-size: 0.95rem; 
+    color: rgb(107, 63, 5); 
+}
+
+
+#search-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+#search-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#search-form button {
+    padding: 10px 20px;
+    background-color: #032d1f;
+    color: beige;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#search-form button:hover {
+    opacity: 0.9; 
+}
+
+
+#resultscontainer {
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+.meaning-card {
+    background-color: rgba(0, 0, 0, 0.03); 
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    border-left: 4px solid #032d1f;
+}
+
+.part-of-speech {
+    font-weight: bold;
+    color: rgb(107, 63, 5);
+}
+
+.play-btn {
+    background: none;
+    border: 1px solid #032d1f;
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+}

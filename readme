@@ -1,0 +1,55 @@
+# wordsearch
+a single page html using an api to get the meaning of english words that are available 
+
+# what youll find
+Index.html
+ -style. csslink
+ -index.js link
+Style. css
+Index.js
+
+# index.html
+1 my title Wordly dictonary
+link  the style css to your html using <link rel="stylesheet" href="style .css">
+2 A container to hold the form for searching the word  and Displaying the result 
+3 give the form a header, a class and a small paragraph 
+4 class is formheader
+5 header for the form is wordlsearch
+6 SEARCH FORM is given an id  an input type of text and a placeholder "your word goes here" that will appear before the user has put any input in the form
+7 Display result is given a section  id inside the dic container (div can also be used i used section to differenciate between the main container and its child elements)
+8 close the container div
+9 link the index.js fl to your java script using <script src="index.js"></script>
+
+# stlye .css
+1 use a universal selector  to taget every element on the page  to make the whole page uniform and change it from the default browser element settings
+
+2 body is written without a # or . because we are targetting body specifically as it is a standard html tag
+ i change the color postitioning and sont of the text appearing in the dody for uniformity 
+ flex is used to align items in a ccontainer
+
+ 3 we specifically target the container using . changes made will only appear to the container 
+ max width and width are key here for responsive design based on the screen the html will adapt
+
+ 4 target the form header h1 using a .
+ what stands out is the text-transform which changes it to lower case forcing every letter to display as lowercase
+
+ 5 target the formheader p element 
+ to change the font size and its color
+
+ 6 target the search form we use # as it is unique in our page and to target elements with the id of search form
+  -- flex is used to align the search input and search button side by side
+
+7 target the search form button using a # 
+-- flex is used to align the button to make it look clean and responsive after/if space is left in the search inputwhere flex is also used 
+
+8 search button hove effect 
+-- dictates whether the user will se the hover when they move their button over the button 
+-- opacity makes the button slightly transparent for a stylish view
+
+9 target the meanig card, part-of-speech, play-btn
+to change the background color , padding , font weight , margin bottom, border-radius, boder-left 
+and for the play button the -- cursor pointer changes the mouse from the standard mouse to a pointing hand 
+
+# index.js
+
+
